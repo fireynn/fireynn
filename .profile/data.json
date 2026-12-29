@@ -1,17 +1,37 @@
 {
- "key": "f1c2dec3",
+ "key": "f59b9372",
  "stars": 2,
- "contributions": 38,
- "repos": 3,
+ "contributions": 72,
+ "repos": 4,
  "followers": 3,
  "languages": [
+  [
+   "TypeScript",
+   622654
+  ],
   [
    "Python",
    330034
   ],
   [
+   "Swift",
+   328322
+  ],
+  [
+   "CSS",
+   68202
+  ],
+  [
    "Jupyter Notebook",
    22254
+  ],
+  [
+   "JavaScript",
+   2442
+  ],
+  [
+   "HTML",
+   1486
   ]
  ],
  "days": [
@@ -74,12 +94,12 @@
     "today": false
    },
    {
-    "c": 0,
+    "c": 23,
     "day": 24,
     "today": false
    },
    {
-    "c": 0,
+    "c": 7,
     "day": 25,
     "today": false
    },
@@ -101,7 +121,7 @@
     "today": false
    },
    {
-    "c": 0,
+    "c": 4,
     "day": 29,
     "today": true
    },
@@ -112,7 +132,7 @@
   ]
  ],
  "streak": {
-  "current": 0,
+  "current": 1,
   "longest": 2
  },
  "pins": [],
@@ -125,6 +145,24 @@
    "stars": 2,
    "language": "Shell",
    "topics": []
+  },
+  {
+   "name": "Aether",
+   "url": "https://github.com/fireynn/Aether",
+   "text": "Aether — Monochrome cross-platform AI workspace for Windows & iOS (Subscriptions + 11 APIs + Agent + Explorer + CMD + Wi-Fi Gateway)",
+   "fork": false,
+   "stars": 0,
+   "language": "TypeScript",
+   "topics": [
+    "ai",
+    "chatgpt",
+    "claude",
+    "electron",
+    "gemini",
+    "ios",
+    "swiftui",
+    "windows"
+   ]
   },
   {
    "name": "fireynn",

@@ -1,17 +1,17 @@
 {
- "key": "bdbd1f89",
+ "key": "aa315079",
  "stars": 2,
- "contributions": 79,
+ "contributions": 82,
  "repos": 4,
  "followers": 3,
  "languages": [
   [
-   "TypeScript",
-   622654
+   "Swift",
+   657690
   ],
   [
-   "Swift",
-   522529
+   "TypeScript",
+   622654
   ],
   [
    "Python",
@@ -126,7 +126,7 @@
     "today": false
    },
    {
-    "c": 2,
+    "c": 5,
     "day": 30,
     "today": true
    },
@@ -156,7 +156,7 @@
    "text": "Aether — Monochrome cross-platform AI workspace for Windows & iOS (Subscriptions + 11 APIs + Agent + Explorer + CMD + Wi-Fi Gateway)",
    "fork": false,
    "stars": 0,
-   "language": "TypeScript",
+   "language": "Swift",
    "topics": [
     "ai",
     "chatgpt",
